@@ -4,4 +4,4 @@
 
 * [[Device Driver med Interrupts (Raspberry Pi)]]
 
-* [[Lab 6]] 
+* [[Hot-pluggable Device Driver]] 
