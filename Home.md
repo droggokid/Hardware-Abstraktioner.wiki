@@ -2,6 +2,6 @@
 
 * [[Linux Device Driver med GPIO (Rpi)]] 
 
-* [[Lab 5]] 
+* [[Device Driver med Interrupts (Raspberry Pi)]]
 
 * [[Lab 6]] 
